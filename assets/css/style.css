@@ -1,0 +1,36 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #FFFFFF; /* White */
+}
+
+.navbar {
+    background-color: #FFFFFF; /* White */
+}
+
+.hero {
+    background-color: #FF69B4; /* Pink */
+}
+
+.bg-pink {
+    background-color: #FF69B4; /* Pink */
+}
+
+.text-pink {
+    color: #FF69B4; /* Pink */
+}
+
+.btn-pink {
+    background-color: #FF69B4;
+    border-color: #FF69B4;
+    color: #FFFFFF;
+}
+
+.btn-pink:hover {
+    background-color: #FF1493; /* Darker Pink */
+    color: #FFFFFF;
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3); /* Pink shadow */
+    transition: 0.3s;
+}
